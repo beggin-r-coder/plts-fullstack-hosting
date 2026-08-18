@@ -1,0 +1,12 @@
+<div class="min-h-screen flex flex-col bg-base-200 text-base-content">
+  <app-navbar></app-navbar>
+
+  <div class="flex-1 flex">
+    @if (auth.isAuthenticated()) {
+      <app-sidebar></app-sidebar>
+    }
+    <main class="flex-1 overflow-x-hidden">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+</div>

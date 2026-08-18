@@ -1,0 +1,13 @@
+# Docker ignore file for PLTS backend
+target/
+!target/*.jar
+*.log
+.git
+.gitignore
+.env
+.idea/
+.vscode/
+*.iml
+.DS_Store
+node_modules/
+src/test/
